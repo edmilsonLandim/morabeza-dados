@@ -35,3 +35,8 @@ python -m morabeza.resumo data/vendas_amostra.csv
 ```
 
 Repositório de Edmilson Landim.
+
+## Sobre mim
+
+- Formando: Edmilson Landim
+- Ilha favorita: Sal
