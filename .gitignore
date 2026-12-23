@@ -13,3 +13,7 @@ __pycache__/
 
 # Bases de dados criadas pelo pipeline (Sessão 6)
 /*.db
+
+# Relatório e modelos gerados pelos laboratórios (Labs 9 e 10)
+relatorio_*.md
+*.joblib
